@@ -1,0 +1,88 @@
+/* Full Page Background & Centering */
+.login-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e3f2ff, #eef2ff);
+  padding: 20px;
+}
+
+/* Login Card */
+.login-container {
+  width: 380px;
+  padding: 40px 35px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+/* Title */
+.login-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+}
+
+/* Input Fields */
+.login-container input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: #f1f5ff;
+  font-size: 16px;
+  outline: none;
+  transition: 0.25s;
+}
+
+/* Focus effect */
+.login-container input:focus {
+  background: white;
+  border-color: #0a66ff;
+  box-shadow: 0 0 8px rgba(10, 102, 255, 0.3);
+}
+
+/* Login Button */
+.login-container button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #0a66ff, #0056d6);
+  color: white;
+  transition: 0.25s;
+  box-shadow: 0 6px 15px rgba(0, 102, 255, 0.25);
+}
+
+/* Hover Effect */
+.login-container button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #0056d6, #0047bd);
+}
+
+/* Register text */
+.login-container p {
+  margin-top: 18px;
+  font-size: 15px;
+  color: #333;
+}
+
+.login-container a {
+  color: #0a66ff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}

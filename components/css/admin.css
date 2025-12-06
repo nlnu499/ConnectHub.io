@@ -1,0 +1,80 @@
+.admin-nav {
+  background: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f1f1f1;
+}
+
+.admin-nav h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.admin-links a,
+.admin-links button {
+  margin-left: 15px;
+  background: #6a5acd;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.admin-links button {
+  background: #ff4444;
+}
+
+.admin-container {
+  padding: 30px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.user-card, .stat-card-wide {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.actions a, .actions button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.danger {
+  background: #ff4444;
+  color: white;
+}
+
+.posts-section {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fafafa;
+  border-radius: 10px;
+}
+
+.post-card {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 10px;
+}
